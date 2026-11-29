@@ -57,7 +57,7 @@
     "dev": "bun run src/index.ts",
     "lint": "oxlint --fix .",
     "lint:unsafe": "oxlint --fix --fix-suggestions .",
-    "lint:check": "oxlint .",
+    "lint:check": "oxlint --deny-warnings .",
     "format": "oxfmt --write .",
     "format:check": "oxfmt --check .",
     "test": "bun test",
