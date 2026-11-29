@@ -1,0 +1,31 @@
+// Oxfmt formatter config. Options mirror the previous Biome defaults so the
+// switch from Biome produces a minimal reformat diff.
+{
+  "$schema": "./node_modules/oxfmt/configuration_schema.json",
+  "printWidth": 80,
+  "tabWidth": 2,
+  "useTabs": false,
+  "semi": true,
+  "singleQuote": false,
+  "trailingComma": "all",
+  "bracketSpacing": true,
+  "arrowParens": "always",
+  "endOfLine": "lf",
+  // Biome never reordered package.json keys; keep the hand-written order
+  "sortPackageJson": false,
+  // Same scope as Biome: Markdown and YAML were never formatted, and build
+  // output, local sandboxes and lockfiles are left untouched
+  "ignorePatterns": [
+    "**/*.md",
+    "**/*.yml",
+    "**/*.yaml",
+    "CHANGELOG.md",
+    "bun.lock",
+    "coverage/**",
+    "sandbox/**",
+    "dist/**",
+    "lib/**",
+    "node_modules/**",
+    ".claude/settings.local.json",
+  ],
+}
