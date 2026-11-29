@@ -1,0 +1,30 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["typescript", "unicorn", "oxc", "import"],
+  // Same exclusions as the previous Biome config: build output, coverage, local sandboxes
+  "ignorePatterns": [
+    "coverage/**",
+    "sandbox/**",
+    "dist/**",
+    "lib/**",
+    "node_modules/**",
+    ".claude/settings.local.json"
+  ],
+  "rules": {},
+  "overrides": [
+    {
+      // Tests use `any` and non-null assertions for brevity, as allowed under Biome
+      "files": [
+        "**/*.test.ts",
+        "**/*.test.tsx",
+        "**/tests/**/*.ts",
+        "**/tests/**/*.tsx",
+        "src/__tests__/**"
+      ],
+      "rules": {
+        "typescript/no-explicit-any": "off",
+        "typescript/no-non-null-assertion": "off"
+      }
+    }
+  ]
+}
