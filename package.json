@@ -103,6 +103,6 @@
     "@valibot/to-json-schema": "^1.8.0",
     "husky": "^9.1.7",
     "knip": "^6.47.0",
-    "typescript": "^6.0.3"
+    "typescript": "^7.0.2"
   }
 }
