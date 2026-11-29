@@ -69,14 +69,11 @@
     "generate:schema": "bun scripts/development/generate-schema.ts && biome format --write schema/config.schema.json",
     "validate:schema": "bun scripts/development/check-schema.ts",
     "validate:codecov": "cat codecov.yml | curl --data-binary @- https://codecov.io/validate",
-    "validate:renovate": "$(which npx) --yes --package renovate -- renovate-config-validator renovate.json5 --strict",
     "validate:branch": "git-branch-lint",
     "knip": "knip -c knip.config.ts",
     "knip:fix": "knip -c knip.config.ts --fix",
     "update:docs:knip": "knip -c knip.config.ts --reporter markdown > docs/reports/code-quality/unused-code.md",
-    "update:docs:deps-graph": "tsg --tsconfig tsconfig.build.json --LR --md docs/reports/dependencies/deps-graph.md",
-    "update:docs:deps-graph:layers": "tsg --tsconfig tsconfig.build.json --LR --abstraction src/domain --abstraction src/application --abstraction src/infrastructure --abstraction src/presentation --md docs/reports/dependencies/layers.md",
-    "update:docs": "bun run update:docs:knip && bun run update:docs:deps-graph && bun run update:docs:deps-graph:layers",
+    "update:docs": "bun run update:docs:knip",
     "ci": "bun run lint && bun run format && bun run typecheck && bun run lint:check && bun run format:check && bun run build && bun run knip && bun run test:quiet && bun run update:docs",
     "clean": "rm -rf bun.lock node_modules dist coverage .*.bun-build tsconfig.tsbuildinfo tsconfig.build.tsbuildinfo",
     "clean:install": "bun run clean && bun install",
@@ -96,17 +93,16 @@
     "yaml": "^2.9.1"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.1.3",
-    "@commitlint/cli": "^19.8.1",
-    "@commitlint/config-conventional": "^19.8.1",
-    "@commitlint/types": "^19.8.1",
-    "@elsikora/git-branch-lint": "^1.1.2",
-    "@types/bun": "^1.2.19",
+    "@biomejs/biome": "^2.6.8",
+    "@commitlint/cli": "^21.2.4",
+    "@commitlint/config-conventional": "^21.2.4",
+    "@commitlint/types": "^21.2.3",
+    "@elsikora/git-branch-lint": "^1.2.2",
+    "@types/bun": "^1.4.5",
     "@types/node": "^26.6.6",
-    "@valibot/to-json-schema": "^1.3.0",
-    "@ysk8hori/typescript-graph": "^0.26.4",
+    "@valibot/to-json-schema": "^1.8.0",
     "husky": "^9.1.7",
-    "knip": "^5.62.0",
-    "typescript": "^5.9.2"
+    "knip": "^6.47.0",
+    "typescript": "^7.0.2"
   }
 }
