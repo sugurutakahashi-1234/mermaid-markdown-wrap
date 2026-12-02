@@ -35,7 +35,7 @@ mermaid-markdown-wrap diagram.mmd --log-format json
 **変換後** (`diagram.md`):
 ````markdown
 ```bash
-mermaid-markdown-wrap diagram.mmd
+mermaid-markdown-wrap diagram.mmd --log-format json
 ```
 
 ```mermaid
