@@ -1,5 +1,23 @@
 # Changelog
 
+## [2.0.1](https://github.com/sugurutakahashi-1234/mermaid-markdown-wrap/compare/v2.0.0...v2.0.1) (2026-12-04)
+
+
+### 📚 Documentation
+
+* **readme:** 変換後の例のコマンド行に --log-format json を合わせる ([#61](https://github.com/sugurutakahashi-1234/mermaid-markdown-wrap/issues/61)) ([a34a906](https://github.com/sugurutakahashi-1234/mermaid-markdown-wrap/commit/a34a906a5b4732672cc2a5b5e4657dcc636ca181))
+
+
+### 📦 Build System
+
+* **deps:** npm の依存を 4 件上げる（oxfmt 0.80 を含む） ([#62](https://github.com/sugurutakahashi-1234/mermaid-markdown-wrap/issues/62)) ([df7de36](https://github.com/sugurutakahashi-1234/mermaid-markdown-wrap/commit/df7de3605e95b9a7d016be6518e5b9ebf73f7713))
+* 検査と整形を Biome から oxlint と oxfmt に替える ([#60](https://github.com/sugurutakahashi-1234/mermaid-markdown-wrap/issues/60)) ([861245a](https://github.com/sugurutakahashi-1234/mermaid-markdown-wrap/commit/861245aefe5125787daf16afddc9dca74ed12ab5))
+
+
+### 🔧 Maintenance
+
+* 依存を上げ、Renovate と依存図の生成をやめる ([#58](https://github.com/sugurutakahashi-1234/mermaid-markdown-wrap/issues/58)) ([a576ec2](https://github.com/sugurutakahashi-1234/mermaid-markdown-wrap/commit/a576ec204f64cef0b9af5260f4277f2efc7ab70e))
+
 ## [2.0.0](https://github.com/sugurutakahashi-1234/mermaid-markdown-wrap/compare/v1.2.4...v2.0.0) (2026-11-19)
 
 
