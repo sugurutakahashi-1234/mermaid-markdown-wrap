@@ -1,5 +1,8 @@
 # mermaid-markdown-wrap
 
+> [!WARNING]
+> **このリポジトリはメンテナンスを終了し、アーカイブされました。** 公開済みのバージョンは現状のまま利用できますが、今後の更新・バグ修正・PR の受付は予定していません。
+
 [![npm version](https://img.shields.io/npm/v/mermaid-markdown-wrap.svg)](https://www.npmjs.com/package/mermaid-markdown-wrap)
 [![npm downloads](https://img.shields.io/npm/dm/mermaid-markdown-wrap.svg)](https://www.npmjs.com/package/mermaid-markdown-wrap)
 [![install size](https://packagephobia.com/badge?p=mermaid-markdown-wrap)](https://packagephobia.com/result?p=mermaid-markdown-wrap)

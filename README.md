@@ -1,5 +1,8 @@
 # mermaid-markdown-wrap
 
+> [!WARNING]
+> **This repository is no longer maintained and has been archived.** Existing published releases remain available as-is, and no further updates, bug fixes, or pull requests are planned.
+
 [![npm version](https://img.shields.io/npm/v/mermaid-markdown-wrap.svg)](https://www.npmjs.com/package/mermaid-markdown-wrap)
 [![npm downloads](https://img.shields.io/npm/dm/mermaid-markdown-wrap.svg)](https://www.npmjs.com/package/mermaid-markdown-wrap)
 [![install size](https://packagephobia.com/badge?p=mermaid-markdown-wrap)](https://packagephobia.com/result?p=mermaid-markdown-wrap)
